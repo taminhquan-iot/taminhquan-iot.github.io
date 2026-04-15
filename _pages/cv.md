@@ -9,56 +9,20 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Học vấn
+* Sinh viên ngành **Công nghệ Internet vạn vật (IoT)** và Viễn thông
+* **Học viện Công nghệ Bưu chính Viễn thông (PTIT)** - Cơ sở TP.HCM
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Kỹ năng
+| Phân loại | Kỹ năng chi tiết |
+| :--- | :--- |
+| **Phần cứng & Lập trình** | Vi điều khiển, Arduino, ESP32, C/C++, C# |
+| **Công cụ & Phần mềm** | Git/GitHub, MATLAB, Proteus, Lightroom |
+| **Ngoại ngữ** | Tiếng Trung (Đang luyện HSK 2 - HSK 3) |
+| **Kỹ năng mềm** | Giảng dạy (Bóng rổ), Truyền thông, Làm việc nhóm |
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Dự án nổi bật
+* **Hệ thống theo dõi nhiệt độ LM35 (04/2026):** Lập trình Arduino Uno đọc dữ liệu 3 kênh (A0, A1, A2) và gửi qua Serial. Giao diện hiển thị đồ thị viết bằng C#.
+* **Hệ thống cảnh báo mực nước:** Thiết kế phần cứng dùng Arduino, ESP32 và đèn LED để theo dõi và cảnh báo mực nước dâng cao.
+* **Thiết bị nhận diện và cảnh báo té ngã:** Viết báo cáo ứng dụng AI và cảm biến để phát hiện té ngã.
+* **Mô phỏng quỹ đạo bay Drone:** Viết script MATLAB mô phỏng Drone bay theo quỹ đạo hình trái tim.
