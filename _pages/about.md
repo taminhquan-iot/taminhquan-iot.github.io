@@ -1,10 +1,26 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "Giới thiệu bản thân"
+excerpt: "About me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
+---
+
+Xin chào, mình là **Tạ Minh Quân**.
+
+Mình hiện đang là sinh viên chuyên ngành **Công nghệ Internet vạn vật (IoT)** và **Viễn thông** tại **Học viện Công nghệ Bưu chính Viễn thông (PTIT)** cơ sở Thành phố Hồ Chí Minh.
+
+## Lĩnh vực quan tâm
+* Nghiên cứu và phát triển hệ thống nhúng, vi điều khiển (IoT).
+* Giảng dạy và tập luyện Bóng rổ. Mình rất đam mê thể thao và hiện đang làm thầy giáo dạy bóng rổ.
+* Nhiếp ảnh và truyền thông: Mình thích phong cách chụp cinematic lighting, chỉnh màu bằng Lightroom và tác nghiệp tại các giải đấu.
+* Nghe nhạc và cày phim truyền hình mỗi khi rảnh rỗi.
+
+## Dự án nổi bật (Arduino)
+* **Hệ thống theo dõi nhiệt độ LM35:** Dự án sử dụng board Arduino Uno và 3 cảm biến LM35 (đọc qua kênh A0, A1, A2) để đo nhiệt độ môi trường, gửi dữ liệu qua Serial và hiển thị đồ thị trên ứng dụng C# máy tính.
+* **Hệ thống cảnh báo mực nước:** Thiết kế phần cứng sử dụng Arduino, ESP32 kết hợp đèn LED để nhận diện và cảnh báo mực nước dâng cao.
 ---
 
 This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
