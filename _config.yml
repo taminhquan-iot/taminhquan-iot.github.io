@@ -9,11 +9,11 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+title                    : "Portfolio của Tạ Minh Quân"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+name                     : &name "Tạ Minh Quân"
+description              : &description "Sinh viên chuyên ngành IoT tại PTIT."   # Update this with a general description of your site, this is the default if not overridden by a page
+url                      : "https://taminhquan-iot.github.io" # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Tạ Minh Quân"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "Đam mê công nghệ IoT, thích chơi bóng rổ và tác nghiệp nhiếp ảnh."
+  location         : "Ho Chi Minh City"
+  employer         : "Posts and Telecommunications Institute of Technology"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "taminhquansg@gmail.com" 
 
   # Academic websites
   academia         : # URL
